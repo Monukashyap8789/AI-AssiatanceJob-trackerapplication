@@ -1,0 +1,11 @@
+import { z } from "zod";
+
+export const registerSchema = z.object({
+  email: z.string().email(),
+  password: z
+    .string()
+    .min(8, "Password must be at least 8 characters")
+    .max(64, "Password must be under 64 characters")
+});
+
+export const loginSchema = registerSchema;

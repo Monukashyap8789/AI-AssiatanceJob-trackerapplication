@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f3f2ec;
+  --panel: #fffdf6;
+  --card: #ffffff;
+  --text: #1b1d1f;
+  --muted: #5c6370;
+  --border: #ddd6c6;
+  --brand: #12664f;
+  --brand-soft: #dcf5ea;
+  --danger: #bf2d2d;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 20%, #f9f3d6 0%, transparent 35%),
+    radial-gradient(circle at 85% 8%, #d8efe7 0%, transparent 28%),
+    var(--bg);
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
